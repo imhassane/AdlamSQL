@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "pu/Xc2c7Jl8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hassow\\source\\repos\\AdlamSQL\\Parser\\Parser.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hassow\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
